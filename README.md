@@ -43,6 +43,3 @@ An AI-powered LinkedIn post generator that creates professional, engaging conten
 
 MIT License
 
-## Author
-
-**Gayan Costa** — [gayancosta519@gmail.com](mailto:gayancosta519@gmail.com)
