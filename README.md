@@ -35,9 +35,6 @@ An AI-powered LinkedIn post generator that creates professional, engaging conten
 
 4. Type a topic and click **Generate Post** to create professional LinkedIn content.
 
-## Screenshots
-
-![LinkedIn Post Creator UI](https://img.shields.io/badge/Status-Live-brightgreen)
 
 ## License
 
